@@ -1,0 +1,43 @@
+# Networks and Systems Security - EPortfolio
+
+## Some choices I made and why
+
+| Choice                               | Reason                                                                                                                                                               |
+| ------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Hosting on GitHub                    | GitHub is a great choice for my eportfolio as every week's work is code heavy, and I have a lot of experience making and maintaining repositories accross the years. |
+| Writing documentation as a README.md | The easiest way to write and read the documentation is by viewing it together with the rest of the work on GitHub. No need to download a separate PDF.               |
+| additional choice                    | additional reason                                                                                                                                                    |
+
+## How to run
+
+### Python Weeks
+
+At the root of the repository there is a requirements.txt file. Idealy use python3.12 or newer to make a venv at the root of the repo and use this environment to run the code in weeks containing python code
+
+```sh
+# Windows, 3.15, py installation manager.
+python3.15 -m venv .venv
+# Or
+py -V:3.15 -m venv .venv
+# Or
+python -m venv .venv
+```
+
+Followed by activating the environment
+
+```sh
+# PowerShell
+./.venv/Scripts/Activate.ps1
+```
+
+And then installing the required packages from the requirements.txt file in the root folder.
+
+```sh
+pip install -r requirements.txt
+```
+
+## Week 1
+
+This week I installed VSCode and setup python. I also filled out the introduction to python notebook in the week1 folder.
+
+![init](./week1/proof-notebook.png)Roof
