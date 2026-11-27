@@ -15,18 +15,12 @@
 At the root of the repository there is a requirements.txt file. Idealy use python3.12 or newer to make a venv at the root of the repo and use this environment to run the code in weeks containing python code
 
 ```sh
-# Windows, 3.15, py installation manager.
 python3.15 -m venv .venv
-# Or
-py -V:3.15 -m venv .venv
-# Or
-python -m venv .venv
 ```
 
 Followed by activating the environment
 
 ```sh
-# PowerShell
 ./.venv/Scripts/Activate.ps1
 ```
 
