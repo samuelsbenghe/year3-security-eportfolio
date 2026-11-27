@@ -38,6 +38,6 @@ pip install -r requirements.txt
 
 ## Week 1
 
-This week I installed VSCode and setup python. I also filled out the introduction to python notebook in the week1 folder.
+This week I installed VSCode and setup python. I also filled out the introduction to python notebook in the week1 folder. During the week 1 seminar we also answered a series of questions related to cybersecurity to test what we know ([PDF](./week1/1-seminar-answers.pdf)).
 
 ![init](./week1/proof-notebook.png)Roof
