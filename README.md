@@ -83,3 +83,11 @@ Run `python 2fa.py`
 ![quiz](./week3/proof-quiz.png)
 
 ## Week 4
+
+During this week I have gained experience in hashing files to detect and ensure file authenticity.
+
+### Proof Quiz Week 4
+
+![quiz](./week4/proof-quiz.png)
+
+## Week 5
