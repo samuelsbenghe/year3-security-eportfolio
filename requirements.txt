@@ -9,3 +9,5 @@ bcrypt
 wapiti3
 requests
 python-nmap
+pefile
+yara-python

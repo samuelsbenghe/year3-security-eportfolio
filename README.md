@@ -111,25 +111,45 @@ python attack.py
 
 ## Week 6
 
-Week 6 was a guest lecture.
+In week 6 I have done a lot of experimenting with inspecting executable files using yara and pefile. I also used procmon to inspect DLLs required by executables, as well as the process stack.
+
+### Proof Hash
+
+![proof](./week6/proof-hash.png)
+
+### Proof String
+
+![proof](./week6/proof-string.png)
+
+### Proof PE Header
+
+![proof](./week6/proof-peheader.png)
+
+### Proof YARA
+
+![proof](./week6/proof-yara.png)
+
+### Proof Full
+
+![proof](./week6/proof-full.png)
 
 ## Week 7
 
 ### Proof WHOIS
 
-![quiz](./week7/proof-whois.png)
+![proof](./week7/proof-whois.png)
 
 ### Proof Black Box
 
-![quiz](./week7/proof-blackbox.png)
+![proof](./week7/proof-blackbox.png)
 
 ### Proof Port Scanner
 
-![quiz](./week7/proof-portscanner.png)
+![proof](./week7/proof-portscanner.png)
 
 ### Proof Nmap Scanner
 
-![quiz](./week7/proof-nmap.png)
+![proof](./week7/proof-nmap.png)
 
 ### Proof Quiz Week 7
 
@@ -137,4 +157,8 @@ Week 6 was a guest lecture.
 
 ## Week 8
 
-No lab for week 8
+No lab for week 8 but there is a quiz!
+
+### Proof Quiz Week 8
+
+![quiz](./week8/proof-quiz.png)
