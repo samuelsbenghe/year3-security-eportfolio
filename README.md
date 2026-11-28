@@ -34,4 +34,22 @@ pip install -r requirements.txt
 
 This week I installed VSCode and setup python. I also filled out the introduction to python notebook in the week1 folder. During the week 1 seminar we also answered a series of questions related to cybersecurity to test what we know ([PDF](./week1/1-seminar-answers.pdf)).
 
-![init](./week1/proof-notebook.png)Roof
+### Proof Notebook
+
+![init](./week1/proof-notebook.png)
+
+### Proof Quiz
+
+![quiz](./week1/proof-quiz.png)
+
+## Week 2
+
+This week I have learnt how to encrypt and securely transfer messages between processes through sockets.
+
+### Sender
+
+![sender](./week2/proof_sender.png)
+
+### Receiver
+
+![receiver](./week2/proof_receiver.png)
