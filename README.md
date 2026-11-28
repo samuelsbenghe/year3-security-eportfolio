@@ -134,3 +134,7 @@ Week 6 was a guest lecture.
 ### Proof Quiz Week 7
 
 ![quiz](./week7/proof-quiz.png)
+
+## Week 8
+
+No lab for week 8
