@@ -7,3 +7,5 @@ cryptography
 pyotp
 bcrypt
 wapiti3
+requests
+python-nmap

@@ -108,3 +108,29 @@ python attack.py
 ### Proof Quiz Week 5
 
 ![quiz](./week5/proof-quiz.png)
+
+## Week 6
+
+Week 6 was a guest lecture.
+
+## Week 7
+
+### Proof WHOIS
+
+![quiz](./week7/proof-whois.png)
+
+### Proof Black Box
+
+![quiz](./week7/proof-blackbox.png)
+
+### Proof Port Scanner
+
+![quiz](./week7/proof-portscanner.png)
+
+### Proof Nmap Scanner
+
+![quiz](./week7/proof-nmap.png)
+
+### Proof Quiz Week 7
+
+![quiz](./week7/proof-quiz.png)
