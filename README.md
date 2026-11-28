@@ -38,7 +38,7 @@ This week I installed VSCode and setup python. I also filled out the introductio
 
 ![init](./week1/proof-notebook.png)
 
-### Proof Quiz
+### Proof Quiz Week 1
 
 ![quiz](./week1/proof-quiz.png)
 
@@ -53,3 +53,33 @@ This week I have learnt how to encrypt and securely transfer messages between pr
 ### Receiver
 
 ![receiver](./week2/proof_receiver.png)
+
+### Proof Quiz Week 2
+
+![quiz](./week2/proof_quiz.png)
+
+## Week 3
+
+Week 3 I explored password strengths and weaknesses, password encryption, salting, peppering and 2FA+OTP.
+
+### Section 1: Discussion Points
+
+Run `python strength_analysis.py`
+
+### Section 2: Don't Store Passwords, Store Hashes
+
+Run `python hashing.py`
+
+### Section 3: Salt and Pepper
+
+Run `python hashing2.py`
+
+### Section 4: Implementing Two-Factor Authentication (2FA)
+
+Run `python 2fa.py`
+
+### Proof Quiz Week 3
+
+![quiz](./week3/proof-quiz.png)
+
+## Week 4
