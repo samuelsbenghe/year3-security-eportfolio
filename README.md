@@ -162,3 +162,31 @@ No lab for week 8 but there is a quiz!
 ### Proof Quiz Week 8
 
 ![quiz](./week8/proof-quiz.png)
+
+## Week 9
+
+During week 9 I have learnt hot to locally host models on my device, run commands and also how to spin up processes to already loaded models and rewrite the instructions. This can make the model leak it's previous instructions as well as give false information or leak system information.
+
+### Proof Deployment
+
+![proof](./week9/proof-deploy.png)
+
+### Proof Exploring Key Injection
+
+![proof](./week9/proof-injection.png)
+
+### Proof Data Poisoning
+
+![proof](./week9/proof-datapoison.png)
+
+### Proof Model Inversion
+
+![proof](./week9/proof-modelinversion.png)
+
+### Proof Model Extraction
+
+![proof](./week9/proof-modelextraction.png)
+
+### Proof Quiz Week 9
+
+![quiz](./week9/proof-quiz.png)
